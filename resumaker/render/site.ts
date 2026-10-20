@@ -44,10 +44,14 @@ export const siteTimeline = (): TimelineRow[] => {
 
   return rows.map((e, i) => {
     const repeated = rows[i - 1]?.org === e.org;
-    const [label, suffix] =
-      typeof e.timeline === "string"
-        ? e.timeline.split("|").map((s) => s.trim())
-        : [e.label, repeated ? undefined : e.suffix];
+
+    let label, suffix;
+    if (typeof e.timeline === "string") {
+      [label, suffix] = e.timeline.split("|").map((s) => s.trim());
+    } else {
+      [label, suffix] = [e.label, e.suffix];
+    }
+
     return {
       id: e.id,
       years: when(e.when)!.years,

@@ -10,6 +10,8 @@ import { siteTimeline } from "../../resumaker/render/site";
 const getStaticProps = async () => {
   const indexEntries: IndexEntry[] = await ReadIndex(true);
 
+  console.log(siteTimeline());
+
   return {
     articles: indexEntries.filter((x) => x.pinned),
     news,
