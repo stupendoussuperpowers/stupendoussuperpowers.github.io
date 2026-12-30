@@ -39,8 +39,7 @@ declare global {
     botm?: boolean;
     boty?: boolean;
     recList?: boolean;
-    // Filled from Wikidata by scripts/enrich-books.mjs (wikidata = source item).
-    wikidata?: string;
+    wikidata?: string; // Wikidata item the values below came from, if any
     isbn?: string; // edition read, from the Goodreads export
     openLibrary?: string; // Open Library edition key the values came from
     originalLanguage?: string;

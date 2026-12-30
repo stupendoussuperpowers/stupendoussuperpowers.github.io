@@ -543,7 +543,6 @@ function CriticalView({ books }: { books: Book[] }) {
     .filter((book) => book.boty)
     .toSorted((a, b) => readDate(b).year - readDate(a).year);
   const recs = books.filter((book) => book.recList);
-  const snubbed = fiveStars.filter((book) => !book.recList);
 
   return (
     <>
@@ -740,79 +739,13 @@ function SeasonalView({ books }: { books: Book[] }) {
 }
 
 /* ------------------------------------------------------------------ *
- * Language + Genre (fed by scripts/enrich-books.mjs, from Wikidata)
+ * Language + Genre (originalLanguage, translator, form, genres)
  * ------------------------------------------------------------------ */
-
-function Coverage({
-  books,
-  has,
-  fields,
-}: {
-  books: Book[];
-  has: (book: Book) => boolean;
-  fields: string[];
-}) {
-  const filled = books.filter(has).length;
-  const missing = books.filter((book) => !has(book));
-
-  return (
-    <Section
-      title="Data coverage"
-      note={`${filled}/${books.length} books · source: Wikidata`}
-    >
-      <details className="nerd-row-details">
-        <summary className="nerd-row nerd-coverage">
-          <span className="nerd-row-label">
-            {fields.map((field) => (
-              <code key={field}>{field} </code>
-            ))}
-          </span>
-          <Bar value={filled} max={books.length} cells={20} />
-          <span className="nerd-num">{pct(filled, books.length)}%</span>
-        </summary>
-        {missing.length > 0 && (
-          <>
-            <p className="nerd-dim nerd-small">
-              Not on Wikidata yet, fill these in by hand in assets/books.json:
-            </p>
-            <BookList books={missing} />
-          </>
-        )}
-      </details>
-    </Section>
-  );
-}
-
-function NeedsData({ pitch, snippet }: { pitch: string; snippet: string }) {
-  return (
-    <>
-      <div className="nerd-placeholder-banner">
-        <span className="nerd-placeholder-tag">needs data</span>
-        <span>{pitch}</span>
-      </div>
-      <Section
-        title="To unlock"
-        note="run node scripts/enrich-books.mjs --write"
-      >
-        <pre className="nerd-snippet">{snippet}</pre>
-      </Section>
-    </>
-  );
-}
 
 const isEnglish = (book: Book) => book.originalLanguage === "English";
 
 function LanguageView({ books }: { books: Book[] }) {
   const known = books.filter((book) => book.originalLanguage);
-  if (!known.length) {
-    return (
-      <NeedsData
-        pitch="Which languages I read in language, and how translated books rate against English originals."
-        snippet={`"originalLanguage": "Czech",\n"translator": "Michael Henry Heim"`}
-      />
-    );
-  }
-
   const translated = known.filter((book) => !isEnglish(book));
   const languages = Array.from(
     groupBy(known, (book) => [book.originalLanguage!]),
@@ -902,15 +835,6 @@ const FORM_LABELS: Record<NonNullable<Book["form"]>, string> = {
 function GenreView({ books }: { books: Book[] }) {
   const withForm = books.filter((book) => book.form);
   const withGenres = books.filter((book) => book.genres?.length);
-  if (!withForm.length && !withGenres.length) {
-    return (
-      <NeedsData
-        pitch="Novels vs. story collections vs. nonfiction vs. comics vs. plays vs. poetry, plus the genres underneath."
-        snippet={`"form": "stories",\n"genres": ["literary fiction", "satire"]`}
-      />
-    );
-  }
-
   const forms = (Object.keys(FORM_LABELS) as NonNullable<Book["form"]>[])
     .map((form) => ({
       form,

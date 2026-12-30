@@ -484,10 +484,6 @@
   grid-template-columns: var(--label, 24ch) auto 3ch 3ch;
 }
 
-.nerd-coverage {
-  grid-template-columns: 24ch auto 4ch;
-}
-
 .nerd-row-label {
   overflow: hidden;
   text-overflow: ellipsis;
@@ -853,20 +849,6 @@ ol.nerd-shelf li::before {
   color: var(--background-color);
   font-size: 0.78rem;
   text-transform: uppercase;
-}
-
-.nerd-ghost {
-  opacity: 0.45;
-  filter: blur(0.3px);
-  user-select: none;
-}
-
-.nerd-snippet {
-  margin: 0;
-  padding: calc(var(--line-height) * 0.5) 1ch;
-  background: var(--background-color-alt);
-  opacity: 1;
-  font-size: 0.85rem;
 }
 
 @media screen and (max-width: 820px) {
