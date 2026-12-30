@@ -31,10 +31,17 @@
     "originalLanguage": "Dutch",
     "isbn": "9781590170137",
     "openLibrary": "OL3553525M",
-    "translator": "Hans Koning"
+    "translator": "Hans Koning",
+    "genres": [
+      "fiction",
+      "magical realism",
+      "classics",
+      "literary fiction",
+      "historical fiction"
+    ]
   },
   {
-    "title": "Enter the Aadvark",
+    "title": "Enter the Aardvark",
     "author": "Anthony, Jessica",
     "rating": 4,
     "dateRead": "Nov 13, 2026",
@@ -45,6 +52,7 @@
     "recList": false,
     "isoCode": "US",
     "form": "novel",
+    "originalLanguage": "English",
     "genres": ["politics", "satire"],
     "isbn": "9780316536158",
     "openLibrary": "OL27933241M"
@@ -60,9 +68,11 @@
     "boty": false,
     "recList": false,
     "isoCode": "US, KR",
-    "form": "short stories",
+    "form": "stories",
     "isbn": "9781956046335",
-    "openLibrary": "OL51427979M"
+    "openLibrary": "OL51427979M",
+    "originalLanguage": "English",
+    "genres": ["fiction", "literary fiction", "absurdism"]
   },
   {
     "title": "Hollywood, Ending",
@@ -77,7 +87,9 @@
     "isoCode": "US",
     "wikidata": "Q139376979",
     "form": "novel",
-    "isbn": "9780525556657"
+    "isbn": "9780525556657",
+    "originalLanguage": "English",
+    "genres": ["romance", "contemporary", "adult", "fiction"]
   },
   {
     "title": "The End of The Story",
@@ -92,7 +104,9 @@
     "isoCode": "US",
     "form": "novel",
     "isbn": "9780312423711",
-    "openLibrary": "OL9411948M"
+    "openLibrary": "OL9411948M",
+    "originalLanguage": "English",
+    "genres": ["fiction", "literary fiction"]
   },
   {
     "title": "Babylon, South Dakota",
@@ -107,7 +121,9 @@
     "isoCode": "US, CN",
     "form": "novel",
     "isbn": "9780316576277",
-    "openLibrary": "OL63195702M"
+    "openLibrary": "OL63195702M",
+    "originalLanguage": "English",
+    "genres": ["historical fiction", "magical realism", "science fiction"]
   },
   {
     "title": "Somebody Who Will Love You in All Your Damaged Glory",
@@ -119,7 +135,10 @@
     "reviewLink": "https://www.goodreads.com/review/show/8829446768",
     "boty": false,
     "recList": false,
-    "isoCode": "US"
+    "isoCode": "US",
+    "originalLanguage": "English",
+    "form": "stories",
+    "genres": ["fiction", "contemporary", "romance", "humor", "anthologies"]
   },
   {
     "title": "Half of a Yellow Sun",
@@ -154,7 +173,16 @@
     "originalLanguage": "Basque",
     "form": "novel",
     "isbn": "9781566896504",
-    "openLibrary": "OL39415022M"
+    "openLibrary": "OL39415022M",
+    "genres": [
+      "fiction",
+      "autofiction",
+      "history",
+      "art",
+      "politics",
+      "Basque literature"
+    ],
+    "translator": "Elizabeth Macklin"
   },
   {
     "title": "Temper",
@@ -165,7 +193,10 @@
     "year": "2023",
     "countryOfOrigin": "United Kingdom",
     "isbn": "9781914148286",
-    "openLibrary": "OL38979436M"
+    "openLibrary": "OL38979436M",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["fiction", "contemporary"]
   },
   {
     "title": "Back Story",
@@ -177,7 +208,10 @@
     "isoCode": "GB",
     "botm": true,
     "isbn": "9780007351732",
-    "openLibrary": "OL30154356M"
+    "openLibrary": "OL30154356M",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["autobiography", "humor"]
   },
   {
     "title": "Jerks",
@@ -188,7 +222,10 @@
     "countryOfOrigin": "United States",
     "isoCode": "US",
     "isbn": "9781951853105",
-    "openLibrary": "OL36023409M"
+    "openLibrary": "OL36023409M",
+    "originalLanguage": "English",
+    "form": "stories",
+    "genres": ["fiction"]
   },
   {
     "title": "Misinterpretation",
@@ -200,7 +237,10 @@
     "isoCode": "AL, US",
     "wikidata": "Q136352404",
     "isbn": "9781959030805",
-    "openLibrary": "OL51139103M"
+    "openLibrary": "OL51139103M",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["fiction", "literary fiction", "contemporary", "adult"]
   },
   {
     "title": "Weather",
@@ -215,7 +255,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9780385351102",
-    "openLibrary": "OL27911311M"
+    "openLibrary": "OL27911311M",
+    "genres": ["fiction", "environment", "literary fiction", "contemporary"]
   },
   {
     "title": "Days Come and Go",
@@ -227,7 +268,16 @@
     "countryOfOrigin": "Cameroon",
     "isoCode": "CM",
     "isbn": "9781949641356",
-    "openLibrary": "OL37628660M"
+    "openLibrary": "OL37628660M",
+    "originalLanguage": "French",
+    "form": "novel",
+    "genres": [
+      "historical fiction",
+      "fiction",
+      "African literature",
+      "politics"
+    ],
+    "translator": "Nchanji Njamnsi"
   },
   {
     "title": "Exit Lane",
@@ -237,7 +287,10 @@
     "year": 2025,
     "countryOfOrigin": "United States",
     "isoCode": "US",
-    "isbn": "9798893310610"
+    "isbn": "9798893310610",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["fiction", "romance", "contemporary"]
   },
   {
     "title": "Escape!",
@@ -248,7 +301,10 @@
     "year": 2026,
     "countryOfOrigin": "United States",
     "isoCode": "US",
-    "isbn": "9798217048151"
+    "isbn": "9798217048151",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["fiction", "mystery", "thriller", "adult"]
   },
   {
     "title": "The Soul of a New Machine",
@@ -281,7 +337,8 @@
     "wikidata": "Q107970380",
     "originalLanguage": "Danish",
     "form": "novel",
-    "genres": ["science fiction", "fiction literature"]
+    "genres": ["science fiction", "fiction literature"],
+    "translator": "Martin Aitken"
   },
   {
     "title": "City of Glass",
@@ -296,7 +353,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9780140097313",
-    "openLibrary": "OL2724962M"
+    "openLibrary": "OL2724962M",
+    "genres": ["fiction", "mystery", "New York", "classics", "crime"]
   },
   {
     "title": "Porterhouse Blue",
@@ -323,7 +381,10 @@
     "countryOfOrigin": "United States",
     "isoCode": "US",
     "isbn": "9780615791791",
-    "openLibrary": "OL32730663M"
+    "openLibrary": "OL32730663M",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["bizarro fiction", "fiction"]
   },
   {
     "title": "The Last Will & Testament of Senhor da Silva Araújo",
@@ -338,7 +399,8 @@
     "form": "novel",
     "isbn": "9780811215657",
     "openLibrary": "OL3288656M",
-    "translator": "Sheila Faria Glaser"
+    "translator": "Sheila Faria Glaser",
+    "genres": ["fiction", "African literature", "literary fiction"]
   },
   {
     "title": "Ignorance",
@@ -353,7 +415,9 @@
     "originalLanguage": "French",
     "form": "novel",
     "isbn": "9780060002107",
-    "openLibrary": "OL7274313M"
+    "openLibrary": "OL7274313M",
+    "genres": ["fiction", "philosophy", "classics"],
+    "translator": "Linda Asher"
   },
   {
     "title": "My Brilliant Friend",
@@ -369,7 +433,8 @@
     "wikidata": "Q22263533",
     "originalLanguage": "Italian",
     "form": "novel",
-    "genres": ["Bildungsroman"]
+    "genres": ["Bildungsroman"],
+    "translator": "Ann Goldstein"
   },
   {
     "title": "House Under Snow",
@@ -380,7 +445,10 @@
     "countryOfOrigin": "United States",
     "isoCode": "US",
     "isbn": "9780156027465",
-    "openLibrary": "OL7365543M"
+    "openLibrary": "OL7365543M",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["fiction", "coming of age", "literary fiction"]
   },
   {
     "title": "Man in the Dark",
@@ -440,7 +508,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9780771005459",
-    "openLibrary": "OL53226922M"
+    "openLibrary": "OL53226922M",
+    "genres": ["fiction", "historical fiction", "literary fiction", "poetry"]
   },
   {
     "title": "Roman Stories",
@@ -455,7 +524,9 @@
     "originalLanguage": "Italian",
     "form": "stories",
     "isbn": "9780593536322",
-    "openLibrary": "OL46688937M"
+    "openLibrary": "OL46688937M",
+    "genres": ["fiction", "contemporary"],
+    "translator": "Jhumpa Lahiri and Todd Portnowitz"
   },
   {
     "title": "The Book of Laughter and Forgetting",
@@ -470,7 +541,9 @@
     "originalLanguage": "Czech",
     "form": "novel",
     "isbn": "9780060932145",
-    "openLibrary": "OL9239792M"
+    "openLibrary": "OL9239792M",
+    "genres": ["fiction", "philosophy", "politics", "historical fiction"],
+    "translator": "Aaron Asher"
   },
   {
     "title": "Solaris",
@@ -479,7 +552,11 @@
     "dateRead": "Dec 31, 2024",
     "year": 1961,
     "countryOfOrigin": "Poland",
-    "isoCode": "PL"
+    "isoCode": "PL",
+    "originalLanguage": "Polish",
+    "form": "novel",
+    "genres": ["science fiction", "philosophy"],
+    "translator": "Joanna Kilmartin and Steve Cox"
   },
   {
     "title": "The Moustache",
@@ -495,7 +572,8 @@
     "form": "novel",
     "isbn": "9780340508022",
     "openLibrary": "OL21317232M",
-    "translator": "Lanie Goodman"
+    "translator": "Lanie Goodman",
+    "genres": ["fiction", "classics", "thriller", "horror", "absurdism"]
   },
   {
     "title": "The Unbearable Lightness of Being",
@@ -512,7 +590,8 @@
     "form": "novel",
     "genres": ["philosophical fiction"],
     "isbn": "9780571224388",
-    "openLibrary": "OL30124581M"
+    "openLibrary": "OL30124581M",
+    "translator": "Michael Henry Heim"
   },
   {
     "title": "Bluets",
@@ -539,7 +618,10 @@
     "year": 2022,
     "countryOfOrigin": "India",
     "isoCode": "IN",
-    "isbn": "9789356996991"
+    "isbn": "9789356996991",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["science fiction", "humor"]
   },
   {
     "title": "Devil's Advocate",
@@ -550,7 +632,10 @@
     "year": 2018,
     "countryOfOrigin": "India",
     "isoCode": "IN",
-    "isbn": "9789352779857"
+    "isbn": "9789352779857",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["autobiography", "politics"]
   },
   {
     "title": "Ghachar Ghochar",
@@ -583,7 +668,8 @@
     "originalLanguage": "English",
     "form": "stories",
     "isbn": "9780316767729",
-    "openLibrary": "OL9539890M"
+    "openLibrary": "OL9539890M",
+    "genres": ["fiction", "classics", "American literature"]
   },
   {
     "title": "If on a Winter's Night a Traveler",
@@ -597,7 +683,8 @@
     "wikidata": "Q1032190",
     "originalLanguage": "Italian",
     "form": "novel",
-    "genres": ["hypertext fiction"]
+    "genres": ["hypertext fiction"],
+    "translator": "William Weaver"
   },
   {
     "title": "Airframe",
@@ -630,7 +717,8 @@
     "form": "poetry",
     "genres": ["love"],
     "isbn": "9780143039969",
-    "openLibrary": "OL7361808M"
+    "openLibrary": "OL7361808M",
+    "translator": "W.S. Merwin"
   },
   {
     "title": "Tomorrow, and Tomorrow, and Tomorrow",
@@ -645,7 +733,15 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9780735243347",
-    "openLibrary": "OL47709411M"
+    "openLibrary": "OL47709411M",
+    "genres": [
+      "coming of age",
+      "fiction",
+      "romance",
+      "contemporary",
+      "unusual narration",
+      "video games"
+    ]
   },
   {
     "title": "Who's Afraid of Virginia Woolf?",
@@ -675,7 +771,8 @@
     "form": "novel",
     "isbn": "9780593318317",
     "openLibrary": "OL30088839M",
-    "translator": "Jhumpa Lahiri"
+    "translator": "Jhumpa Lahiri",
+    "genres": ["literary fiction", "contemporary"]
   },
   {
     "title": "A Streetcar Named Desire",
@@ -707,7 +804,9 @@
     "wikidata": "Q112609827",
     "originalLanguage": "English",
     "isbn": "9780525557593",
-    "openLibrary": "OL35162615M"
+    "openLibrary": "OL35162615M",
+    "form": "novel",
+    "genres": ["fiction", "literary fiction", "contemporary", "academia"]
   },
   {
     "title": "Important Artifacts and Personal Property from the Collection of Lenore Doolan and Harold Morris, Including Books, Street Fashion, and Jewelry",
@@ -720,7 +819,14 @@
     "recList": true,
     "isbn": "9780374175306",
     "openLibrary": "OL22658008M",
-    "form": "nonfiction"
+    "form": "graphic",
+    "originalLanguage": "English",
+    "genres": [
+      "fiction",
+      "graphic novel",
+      "epistolary literature",
+      "photography"
+    ]
   },
   {
     "title": "Exercises in Style",
@@ -752,7 +858,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9780679735724",
-    "openLibrary": "OL7700018M"
+    "openLibrary": "OL7700018M",
+    "genres": ["fiction", "fantasy", "literary fiction"]
   },
   {
     "title": "The Test of My Life",
@@ -763,7 +870,10 @@
     "countryOfOrigin": "India",
     "isoCode": "IN",
     "isbn": "9788184002980",
-    "openLibrary": "OL31218932M"
+    "openLibrary": "OL31218932M",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["autobiography", "sports"]
   },
   {
     "title": "The Sense of an Ending",
@@ -792,7 +902,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9781594206627",
-    "openLibrary": "OL26888518M"
+    "openLibrary": "OL26888518M",
+    "genres": ["fiction", "thriller", "mystery"]
   },
   {
     "title": "The Complete Maus",
@@ -820,7 +931,9 @@
     "botm": true,
     "isbn": "9788172237103",
     "openLibrary": "OL16779382M",
-    "form": "graphic"
+    "form": "graphic",
+    "originalLanguage": "English",
+    "genres": ["graphic novel"]
   },
   {
     "title": "Persepolis: The Story of a Childhood",
@@ -835,7 +948,8 @@
     "form": "graphic",
     "genres": ["graphic novel", "graphic memoir", "Bildungsroman"],
     "isbn": "9780375714573",
-    "openLibrary": "OL7426692M"
+    "openLibrary": "OL7426692M",
+    "translator": "Mattias Ripa"
   },
   {
     "title": "Persepolis 2: The Story of a Return",
@@ -846,10 +960,18 @@
     "countryOfOrigin": "Iran",
     "isoCode": "IR",
     "wikidata": "Q138559006",
-    "originalLanguage": "English",
+    "originalLanguage": "French",
     "form": "graphic",
     "isbn": "9780375714665",
-    "openLibrary": "OL7426699M"
+    "openLibrary": "OL7426699M",
+    "genres": [
+      "fiction",
+      "autofiction",
+      "graphic novel",
+      "politics",
+      "historical fiction"
+    ],
+    "translator": "Anjali Singh"
   },
   {
     "title": "Animal Farm",
@@ -885,7 +1007,8 @@
     "isbn": "9781847379689",
     "openLibrary": "OL31318695M",
     "originalLanguage": "English",
-    "form": "novel"
+    "form": "novel",
+    "genres": ["fiction", "contemporary", "unusual narration", "humor"]
   },
   {
     "title": "The Idiot",
@@ -899,7 +1022,14 @@
     "originalLanguage": "English",
     "isbn": "9781594205613",
     "openLibrary": "OL26367861M",
-    "form": "novel"
+    "form": "novel",
+    "genres": [
+      "fiction",
+      "contemporary",
+      "autofiction",
+      "academia",
+      "coming of age"
+    ]
   },
   {
     "title": "Normal People",
@@ -914,7 +1044,8 @@
     "originalLanguage": "English",
     "form": "novel",
     "isbn": "9781984822178",
-    "openLibrary": "OL27330017M"
+    "openLibrary": "OL27330017M",
+    "genres": ["fiction", "contemporary", "coming of age", "romance"]
   },
   {
     "title": "Let It Snow",
@@ -940,7 +1071,9 @@
     "wikidata": "Q110413390",
     "originalLanguage": "English",
     "isbn": "9780525425892",
-    "openLibrary": "OL26886929M"
+    "openLibrary": "OL26886929M",
+    "form": "novel",
+    "genres": ["young adult"]
   },
   {
     "title": "An Absolutely Remarkable Thing",

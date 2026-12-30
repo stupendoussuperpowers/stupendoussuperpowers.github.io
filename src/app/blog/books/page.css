@@ -279,3 +279,631 @@
     white-space: normal;
   }
 }
+
+/* ------------------------------------------------------------------ *
+ * "Stats for ___ Nerds" view switcher
+ * ------------------------------------------------------------------ */
+
+.nerd-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 1ch;
+  margin: 0;
+  font-weight: var(--font-weight-medium);
+}
+
+.nerd-switch > *,
+.nerd-switch label {
+  width: auto;
+  margin: 0;
+}
+
+.nerd-select-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.nerd-select-wrap::after {
+  position: absolute;
+  top: 50%;
+  right: 1ch;
+  content: "▾";
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.nerd-select-wrap select {
+  height: calc(var(--line-height) * 1.6);
+  padding: 0 3ch 0 1ch;
+  border: var(--border-thickness) solid var(--text-color);
+  border-radius: 0;
+  background: var(--background-color);
+  color: var(--text-color);
+  font: inherit;
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.nerd-select-wrap select:hover {
+  background: var(--background-color-alt);
+}
+
+.nerd-select-wrap select:focus-visible {
+  outline: 1px solid var(--text-color);
+  outline-offset: 2px;
+}
+
+.nerd-view {
+  margin-top: var(--line-height);
+  animation: nerd-in 180ms ease-out;
+}
+
+.nerd-view > .books-stats-line {
+  margin-top: 0;
+}
+
+@keyframes nerd-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nerd-view {
+    animation: none;
+  }
+}
+
+/* Every nerd view controls its own spacing. */
+.nerd-view
+  :where(
+    .nerd-section,
+    .nerd-facts,
+    .nerd-aside,
+    .nerd-columns,
+    .nerd-placeholder-banner
+  )
+  * {
+  margin-top: 0;
+}
+
+.nerd-dim {
+  color: var(--text-color-alt);
+}
+
+.nerd-num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Summary strip, same rules as the default stats line. */
+.nerd-facts {
+  display: grid;
+  grid-template-columns: repeat(var(--facts, 4), minmax(0, 1fr));
+  gap: 2ch;
+  margin: 0;
+  padding: calc(var(--line-height) * 0.5) 0;
+  border-top: 2px solid var(--background-color-alt);
+  border-bottom: 2px solid var(--background-color-alt);
+  text-align: center;
+}
+
+.nerd-facts dt {
+  color: var(--text-color-alt);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.nerd-facts dd {
+  margin: 0;
+  font-weight: var(--font-weight-bold);
+}
+
+.nerd-section {
+  margin-top: calc(var(--line-height) * 2);
+}
+
+.nerd-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 2ch;
+  margin: 0 0 calc(var(--line-height) * 0.5);
+  padding-bottom: calc(var(--line-height) * 0.25);
+  border-bottom: 2px solid var(--text-color);
+  font-size: 1rem;
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+}
+
+.nerd-heading .nerd-dim {
+  font-size: 0.78rem;
+  font-weight: var(--font-weight-normal);
+  text-transform: none;
+}
+
+.nerd-aside {
+  margin-top: calc(var(--line-height) * 2);
+  padding-left: 1ch;
+  border-left: 4px solid var(--background-color-alt);
+}
+
+/* Text bars */
+/* Square bars: --track squares long, --filled of them inked. */
+.nerd-bar {
+  --cell: 0.62rem;
+  --gap: 2px;
+  display: block;
+  width: calc(var(--track) * var(--cell));
+  height: calc(var(--cell) - var(--gap));
+  align-self: center;
+  background:
+    linear-gradient(var(--text-color), var(--text-color)) 0 0 /
+      calc(var(--filled) * var(--cell)) 100% no-repeat,
+    linear-gradient(#e6e6e6, #e6e6e6) 0 0 / 100% 100% no-repeat;
+  -webkit-mask: repeating-linear-gradient(
+    90deg,
+    #000 0 calc(var(--cell) - var(--gap)),
+    transparent 0 var(--cell)
+  );
+  mask: repeating-linear-gradient(
+    90deg,
+    #000 0 calc(var(--cell) - var(--gap)),
+    transparent 0 var(--cell)
+  );
+}
+
+.nerd-bar-muted {
+  background:
+    linear-gradient(#9a9a9a, #9a9a9a) 0 0 / calc(var(--filled) * var(--cell))
+      100% no-repeat,
+    linear-gradient(#e6e6e6, #e6e6e6) 0 0 / 100% 100% no-repeat;
+}
+
+/* Rows of label / bar / count (optionally expandable) */
+.nerd-rows {
+  display: grid;
+}
+
+.nerd-row {
+  display: grid;
+  grid-template-columns: var(--label, 24ch) auto 3ch;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2ch;
+  padding: 2px 0.5ch;
+}
+
+.nerd-rows-extra .nerd-row {
+  grid-template-columns: var(--label, 24ch) auto 3ch 3ch;
+}
+
+.nerd-coverage {
+  grid-template-columns: 24ch auto 4ch;
+}
+
+.nerd-row-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nerd-row-details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.nerd-row-details > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.nerd-row-details > summary::-webkit-details-marker,
+.nerd-row-details > summary::marker {
+  display: none;
+  content: "";
+}
+
+.nerd-row-details > summary:hover,
+.nerd-row-details[open] > summary {
+  background: var(--background-color-alt);
+}
+
+.nerd-row-details[open] > summary {
+  margin-bottom: 0;
+}
+
+.nerd-book-list {
+  margin: 0 0 calc(var(--line-height) * 0.5);
+  padding: calc(var(--line-height) * 0.25) 0 calc(var(--line-height) * 0.25) 4ch;
+  border-left: 2px solid var(--background-color-alt);
+  margin-left: 1.5ch;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+/* globals.css gives every marker inside <details> a ▶/▼; not here. */
+.nerd-book-list li::marker {
+  content: none;
+}
+
+.nerd-small {
+  margin: calc(var(--line-height) * 0.5) 0 0 1.5ch;
+  font-size: 0.85rem;
+}
+
+.nerd-book-plain {
+  font-weight: var(--font-weight-bold);
+}
+
+.nerd-legend {
+  margin-top: calc(var(--line-height) * 0.5);
+  font-size: 0.78rem;
+}
+
+/* Geography: progress + best per country */
+.nerd-progress {
+  display: inline-grid;
+  justify-items: center;
+  gap: 4px;
+}
+
+.nerd-best {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(var(--line-height) * 0.5) 4ch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nerd-best li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: baseline;
+  gap: 0 1ch;
+  padding: 0 0 calc(var(--line-height) * 0.5);
+  border-bottom: 2px solid var(--background-color-alt);
+}
+
+.nerd-best li::marker {
+  content: none;
+}
+
+.nerd-best-country {
+  grid-column: 1 / -1;
+  color: var(--text-color-alt);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.nerd-best-book {
+  font-size: 0.9rem;
+}
+
+/* Genre tags */
+.nerd-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--line-height) * 0.4) 1ch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  justify-content: space-around;
+}
+
+.nerd-tags li {
+  padding: 0 6px;
+  border: 2px solid var(--background-color-alt);
+  font-size: 0.85rem;
+  cursor: default;
+}
+
+.nerd-tags li::marker {
+  content: none;
+}
+
+.nerd-tags .nerd-tag-multi {
+  border-color: var(--text-color);
+}
+
+/* History: decade spine */
+.nerd-decades {
+  display: grid;
+}
+
+.nerd-decade {
+  display: grid;
+  grid-template-columns: 6ch 24px minmax(0, 1fr);
+  min-height: calc(var(--line-height) * 1.5);
+}
+
+.nerd-decade-label {
+  padding-right: 1ch;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height);
+  text-align: right;
+}
+
+.nerd-decade-empty .nerd-decade-label {
+  color: var(--text-color-alt);
+  font-weight: var(--font-weight-normal);
+}
+
+.nerd-decade-tick {
+  position: relative;
+}
+
+.nerd-decade-tick::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #111;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.nerd-decade-tick::after {
+  position: absolute;
+  top: calc(var(--line-height) / 2 - 1px);
+  left: 50%;
+  width: 12px;
+  height: 2px;
+  background: #111;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.nerd-decade:not(.nerd-decade-empty) .nerd-decade-tick::after {
+  top: calc(var(--line-height) / 2 - 2px);
+  width: 20px;
+  height: 4px;
+}
+
+.nerd-decade-body {
+  padding: 0 0 calc(var(--line-height) * 0.5) 1ch;
+}
+
+.nerd-decade-bar {
+  display: flex;
+  gap: 1ch;
+}
+
+.nerd-decade-titles {
+  font-size: 0.85rem;
+  line-height: calc(var(--line-height) * 1.1);
+}
+
+/* Critical */
+.nerd-stars {
+  white-space: nowrap;
+}
+
+.nerd-star-half {
+  color: #9a9a9a;
+}
+
+.nerd-star-empty {
+  color: #d4d4d4;
+}
+
+.nerd-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4ch;
+}
+
+.nerd-table {
+  width: 100%;
+  border: 0;
+  border-collapse: collapse;
+}
+
+.nerd-table td {
+  padding: 2px 0.5ch;
+  border: 0;
+  vertical-align: baseline;
+}
+
+.nerd-table tr:nth-child(even) {
+  background: #f7f7f7;
+}
+
+.nerd-shelf {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+ol.nerd-shelf li::before {
+  content: none;
+}
+
+.nerd-shelf li {
+  position: relative;
+  display: grid;
+  isolation: isolate;
+  grid-template-columns: 6ch minmax(0, 1fr) auto;
+  gap: 2ch;
+  align-items: baseline;
+  padding: 4px 1ch;
+}
+
+.nerd-shelf li::after {
+  position: absolute;
+  z-index: -1;
+  inset: 2px 0;
+  background: #fff4bf;
+  box-shadow: inset 4px 0 0 #d6a300;
+  content: "";
+}
+
+.nerd-shelf-year {
+  color: #8a6500;
+  font-weight: var(--font-weight-bold);
+}
+
+/* Seasonal */
+.nerd-heatmap-scroll {
+  overflow-x: auto;
+}
+
+.nerd-heatmap {
+  width: 100%;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 3px;
+}
+
+.nerd-heatmap th,
+.nerd-heatmap td {
+  padding: 0;
+  border: 0;
+  font-size: 0.78rem;
+  line-height: calc(var(--line-height) * 1.2);
+  text-align: center;
+}
+
+.nerd-heatmap tbody th {
+  padding-right: 1ch;
+  text-align: right;
+}
+
+.nerd-heatmap thead th {
+  color: var(--text-color-alt);
+  font-weight: var(--font-weight-normal);
+}
+
+.nerd-heat {
+  min-width: 2.5ch;
+}
+
+.nerd-heat-0 {
+  background: #f4f4f4;
+}
+.nerd-heat-1 {
+  background: #d8d8d8;
+}
+.nerd-heat-2 {
+  background: #a8a8a8;
+}
+.nerd-heat-3 {
+  background: #555;
+  color: #fff;
+}
+.nerd-heat-4 {
+  background: #111;
+  color: #fff;
+}
+
+.nerd-heat-key {
+  display: inline-block;
+  width: 1.5ch;
+  height: 0.8rem;
+  margin: 0 1px;
+  vertical-align: middle;
+}
+
+.nerd-seasons {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1ch;
+  height: 9rem;
+}
+
+.nerd-season {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.78rem;
+}
+
+.nerd-season-bar {
+  width: 100%;
+  min-height: 2px;
+  background: repeating-linear-gradient(0deg, #111 0 6px, transparent 6px 8px);
+}
+
+/* Placeholder views */
+.nerd-placeholder-banner {
+  display: flex;
+  gap: 2ch;
+  align-items: baseline;
+  padding: calc(var(--line-height) * 0.5) 1ch;
+  border: 2px dashed var(--text-color-alt);
+}
+
+.nerd-placeholder-tag {
+  flex: none;
+  padding: 0 5px;
+  background: var(--text-color);
+  color: var(--background-color);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.nerd-ghost {
+  opacity: 0.45;
+  filter: blur(0.3px);
+  user-select: none;
+}
+
+.nerd-snippet {
+  margin: 0;
+  padding: calc(var(--line-height) * 0.5) 1ch;
+  background: var(--background-color-alt);
+  opacity: 1;
+  font-size: 0.85rem;
+}
+
+@media screen and (max-width: 820px) {
+  .nerd-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: calc(var(--line-height) * 0.5);
+  }
+
+  .nerd-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .nerd-row,
+  .nerd-rows-extra .nerd-row {
+    --label: 14ch !important;
+    gap: 1ch;
+  }
+
+  .nerd-bar {
+    --cell: 0.4rem;
+  }
+
+  .nerd-best {
+    grid-template-columns: 1fr;
+  }
+
+  .nerd-shelf li {
+    grid-template-columns: 5ch minmax(0, 1fr);
+  }
+
+  .nerd-shelf li > .nerd-dim {
+    display: none;
+  }
+
+  .nerd-placeholder-banner {
+    flex-direction: column;
+    gap: calc(var(--line-height) * 0.25);
+  }
+}

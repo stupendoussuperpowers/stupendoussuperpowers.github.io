@@ -4,6 +4,7 @@ import { Metadata } from "next";
 import { myCustomFont } from "@/ui/font";
 import path from "path";
 import fs from "fs";
+import BookNerdViews from "./BookNerdViews";
 import "./page.css";
 
 type BookAnnotation = {
@@ -19,6 +20,7 @@ const getStaticProps = async () => {
   const books = JSON.parse(fs.readFileSync(filePath, "utf-8")) as Book[];
 
   return {
+    books,
     groupedBooks: groupBooks(books),
     bookStats: getBookStats(books),
   };
@@ -434,7 +436,7 @@ function FlagList({
 }
 
 export default async function Blog() {
-  const { groupedBooks: _books, bookStats } = await getStaticProps(); // assume returns { books: Book[] }
+  const { books, groupedBooks: _books, bookStats } = await getStaticProps(); // assume returns { books: Book[] }
   const bookHighlights = getBookHighlights(_books);
   const flagMidpoint = Math.ceil(bookStats.countryFlags.length / 2);
   const firstCountryFlags = bookStats.countryFlags.slice(0, flagMidpoint);
@@ -455,33 +457,40 @@ export default async function Blog() {
             View on Goodreads
           </Link>
         </div>
-        <div className="books-stats-line">
-          <dl className="books-stats-summary">
-            <div>
-              {bookStats.currentYear} Books <b>{bookStats.currentYearCount}</b>
-            </div>
-            <div>
-              {bookStats.currentYear} Avg{" "}
-              <b>{bookStats.currentYearAverage}/5</b>
-            </div>
-            <div>
-              Overall <b>{bookStats.averageRating}/5</b>
-            </div>
-          </dl>
-          <div className="books-country-stats">
-            <FlagList flags={firstCountryFlags} />
-            <span>
-              Countries <strong>{bookStats.countryCount}</strong>
-            </span>
-            <FlagList flags={secondCountryFlags} />
-          </div>
-        </div>
-        <div className="books-layout">
-          <BooksTimeline
-            bookHighlights={bookHighlights}
-            groupedBooks={_books}
-          />
-        </div>
+        <BookNerdViews
+          books={books}
+          defaultView={
+            <>
+              <div className="books-stats-line">
+                <dl className="books-stats-summary">
+                  <div>
+                    {bookStats.currentYear} Books <b>{bookStats.currentYearCount}</b>
+                  </div>
+                  <div>
+                    {bookStats.currentYear} Avg{" "}
+                    <b>{bookStats.currentYearAverage}/5</b>
+                  </div>
+                  <div>
+                    Overall <b>{bookStats.averageRating}/5</b>
+                  </div>
+                </dl>
+                <div className="books-country-stats">
+                  <FlagList flags={firstCountryFlags} />
+                  <span>
+                    Countries <strong>{bookStats.countryCount}</strong>
+                  </span>
+                  <FlagList flags={secondCountryFlags} />
+                </div>
+              </div>
+              <div className="books-layout">
+                <BooksTimeline
+                  bookHighlights={bookHighlights}
+                  groupedBooks={_books}
+                />
+              </div>
+            </>
+          }
+        />
       </div>
     </div>
   );
