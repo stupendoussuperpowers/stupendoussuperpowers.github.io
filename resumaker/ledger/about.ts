@@ -8,7 +8,7 @@ export const me: About = {
     "https://stupendoussuperpowers.github.io | sahaysanchit.com",
   ],
   interests:
-    "Software Supply-Chain Security, Software Systems, Operating Systems, Observability, Build Systems",
+    "Software Supply Chain Security, Software Systems, Operating Systems, Observability, Build Systems",
   skills: [
     ["Languages", "Rust, Python, Go, C/C++, Node.js, Java, C#"],
     ["Frameworks", "eBPF, React, Next.js, .NET, Android SDK"],

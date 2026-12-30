@@ -19,8 +19,8 @@ export const research: Research[] = [
   },
   {
     id: "lind",
-    org: "Lind-Wasm & 3i (Secure Systems Lab)",
-    title: "Lind-Wasm & 3i (Secure Systems Lab)",
+    org: "Lind-Wasm & 3i (ORCA)",
+    title: "Lind-Wasm & 3i (ORCA)",
     link: "https://github.com/Lind-Project/lind-wasm",
     repo: "Lind-Project/lind-wasm",
     roleTag: "Contributor / Researcher",

@@ -6,7 +6,7 @@
   "scripts": {
     "predev": "node scripts/link-writer.mjs",
     "dev": "next dev",
-    "resume": "tsx resumaker/build.ts",
+    "resume": "tsx resumaker/build.ts && (cd resumaker/out && tectonic resume.tex) && cp resumaker/out/resume.pdf public/sanchit_sahay.pdf ",
     "build:report": "node scripts/build-course-reports.mjs",
     "build:reports": "node scripts/build-course-reports.mjs",
     "prebuild": "rm -rf src/app/writepad src/pages/api",

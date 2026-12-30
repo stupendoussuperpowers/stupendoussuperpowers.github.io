@@ -25,6 +25,7 @@
 \usepackage[parfill]{parskip} % Remove paragraph indentation
 \usepackage{array} % Required for boldface (\bf and \bfseries) tabular columns
 \usepackage{ifthen} % Required for ifthenelse statements
+\usepackage{needspace} % Required to keep section titles with their content
 
 \pagestyle{empty} % Suppress page numbers
 
@@ -94,6 +95,7 @@
 
 % Defines the rSection environment for the large sections within the CV
 \newenvironment{rSection}[1]{ % 1 input argument - section name
+  \needspace{7\baselineskip} % Start a new page rather than strand the title at the bottom of one
   \sectionskip
   \MakeUppercase{#1} % Section title
   \sectionlineskip

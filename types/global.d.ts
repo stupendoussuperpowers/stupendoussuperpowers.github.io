@@ -39,6 +39,15 @@ declare global {
     botm?: boolean;
     boty?: boolean;
     recList?: boolean;
+    // Filled from Wikidata by scripts/enrich-books.mjs (wikidata = source item).
+    wikidata?: string;
+    isbn?: string; // edition read, from the Goodreads export
+    openLibrary?: string; // Open Library edition key the values came from
+    originalLanguage?: string;
+    form?: "novel" | "stories" | "nonfiction" | "graphic" | "play" | "poetry";
+    genres?: string[];
+    // Edition-specific, so only ever added by hand.
+    translator?: string;
   };
 }
 

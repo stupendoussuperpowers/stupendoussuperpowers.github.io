@@ -9,7 +9,11 @@
     "reviewLink": "https://www.goodreads.com/review/show/2651924139",
     "boty": false,
     "recList": true,
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q987186",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["memoir", "epistolary literature"]
   },
   {
     "title": "The Ten Thousand Things",
@@ -21,7 +25,13 @@
     "reviewLink": "https://www.goodreads.com/review/show/9187759567",
     "boty": false,
     "recList": true,
-    "isoCode": "NL, ID"
+    "isoCode": "NL, ID",
+    "wikidata": "Q7768410",
+    "form": "novel",
+    "originalLanguage": "Dutch",
+    "isbn": "9781590170137",
+    "openLibrary": "OL3553525M",
+    "translator": "Hans Koning"
   },
   {
     "title": "Enter the Aadvark",
@@ -33,7 +43,11 @@
     "reviewLink": "https://www.goodreads.com/review/show/9101304645",
     "boty": false,
     "recList": false,
-    "isoCode": "US"
+    "isoCode": "US",
+    "form": "novel",
+    "genres": ["politics", "satire"],
+    "isbn": "9780316536158",
+    "openLibrary": "OL27933241M"
   },
   {
     "title": "God-Disease",
@@ -45,7 +59,10 @@
     "reviewLink": "https://www.goodreads.com/review/show/9039590321",
     "boty": false,
     "recList": false,
-    "isoCode": "US, KR"
+    "isoCode": "US, KR",
+    "form": "short stories",
+    "isbn": "9781956046335",
+    "openLibrary": "OL51427979M"
   },
   {
     "title": "Hollywood, Ending",
@@ -57,7 +74,10 @@
     "reviewLink": "https://www.goodreads.com/review/show/9028104679",
     "boty": false,
     "recList": false,
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q139376979",
+    "form": "novel",
+    "isbn": "9780525556657"
   },
   {
     "title": "The End of The Story",
@@ -69,7 +89,10 @@
     "reviewLink": "https://www.goodreads.com/review/show/8997597290",
     "boty": false,
     "recList": false,
-    "isoCode": "US"
+    "isoCode": "US",
+    "form": "novel",
+    "isbn": "9780312423711",
+    "openLibrary": "OL9411948M"
   },
   {
     "title": "Babylon, South Dakota",
@@ -81,7 +104,10 @@
     "reviewLink": "https://www.goodreads.com/review/show/8917525711",
     "boty": false,
     "recList": false,
-    "isoCode": "US, CN"
+    "isoCode": "US, CN",
+    "form": "novel",
+    "isbn": "9780316576277",
+    "openLibrary": "OL63195702M"
   },
   {
     "title": "Somebody Who Will Love You in All Your Damaged Glory",
@@ -105,7 +131,13 @@
     "reviewLink": "https://www.goodreads.com/review/show/8811134863",
     "boty": false,
     "recList": false,
-    "isoCode": "NG"
+    "isoCode": "NG",
+    "wikidata": "Q3235393",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["historical fiction"],
+    "isbn": "9781400044160",
+    "openLibrary": "OL8363026M"
   },
   {
     "title": "Bilbao-New York-Bilbao",
@@ -117,7 +149,12 @@
     "reviewLink": "https://www.goodreads.com/review/show/8758377790",
     "boty": false,
     "recList": true,
-    "isoCode": "ES"
+    "isoCode": "ES",
+    "wikidata": "Q8247919",
+    "originalLanguage": "Basque",
+    "form": "novel",
+    "isbn": "9781566896504",
+    "openLibrary": "OL39415022M"
   },
   {
     "title": "Temper",
@@ -126,7 +163,9 @@
     "isoCode": "GB",
     "dateRead": "Jun 23, 2026",
     "year": "2023",
-    "countryOfOrigin": "United Kingdom"
+    "countryOfOrigin": "United Kingdom",
+    "isbn": "9781914148286",
+    "openLibrary": "OL38979436M"
   },
   {
     "title": "Back Story",
@@ -136,7 +175,9 @@
     "year": "2012",
     "countryOfOrigin": "United Kingdom",
     "isoCode": "GB",
-    "botm": true
+    "botm": true,
+    "isbn": "9780007351732",
+    "openLibrary": "OL30154356M"
   },
   {
     "title": "Jerks",
@@ -145,7 +186,9 @@
     "dateRead": "Jun 2, 2026",
     "year": 2022,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "isbn": "9781951853105",
+    "openLibrary": "OL36023409M"
   },
   {
     "title": "Misinterpretation",
@@ -154,7 +197,10 @@
     "dateRead": "Mar 31, 2026",
     "year": 2024,
     "countryOfOrigin": "Albania, United States",
-    "isoCode": "AL, US"
+    "isoCode": "AL, US",
+    "wikidata": "Q136352404",
+    "isbn": "9781959030805",
+    "openLibrary": "OL51139103M"
   },
   {
     "title": "Weather",
@@ -164,7 +210,12 @@
     "year": 2020,
     "countryOfOrigin": "United States",
     "isoCode": "US",
-    "botm": true
+    "botm": true,
+    "wikidata": "Q87716738",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9780385351102",
+    "openLibrary": "OL27911311M"
   },
   {
     "title": "Days Come and Go",
@@ -174,7 +225,9 @@
     "reviewLink": "https://goodreads.com//review/show/8418683054",
     "year": 2019,
     "countryOfOrigin": "Cameroon",
-    "isoCode": "CM"
+    "isoCode": "CM",
+    "isbn": "9781949641356",
+    "openLibrary": "OL37628660M"
   },
   {
     "title": "Exit Lane",
@@ -183,7 +236,8 @@
     "dateRead": "Feb 27, 2026",
     "year": 2025,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "isbn": "9798893310610"
   },
   {
     "title": "Escape!",
@@ -193,7 +247,8 @@
     "reviewLink": "https://goodreads.com//review/show/8369199986",
     "year": 2026,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "isbn": "9798217048151"
   },
   {
     "title": "The Soul of a New Machine",
@@ -206,7 +261,13 @@
     "isoCode": "US",
     "botm": true,
     "boty": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q7765374",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["non-fiction"],
+    "isbn": "9780316491976",
+    "openLibrary": "OL9585454M"
   },
   {
     "title": "The Employees",
@@ -216,7 +277,11 @@
     "reviewLink": "https://goodreads.com//review/show/8319757456",
     "year": 2018,
     "countryOfOrigin": "Denmark",
-    "isoCode": "DK"
+    "isoCode": "DK",
+    "wikidata": "Q107970380",
+    "originalLanguage": "Danish",
+    "form": "novel",
+    "genres": ["science fiction", "fiction literature"]
   },
   {
     "title": "City of Glass",
@@ -226,7 +291,12 @@
     "reviewLink": "https://goodreads.com//review/show/8299906381",
     "year": 1985,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q2326482",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9780140097313",
+    "openLibrary": "OL2724962M"
   },
   {
     "title": "Porterhouse Blue",
@@ -236,7 +306,13 @@
     "reviewLink": "https://goodreads.com//review/show/8299897099",
     "year": 1974,
     "countryOfOrigin": "United Kingdom",
-    "isoCode": "GB"
+    "isoCode": "GB",
+    "wikidata": "Q7231687",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["humorous fiction"],
+    "isbn": "9780436204937",
+    "openLibrary": "OL7509276M"
   },
   {
     "title": "All Art is Junk",
@@ -245,7 +321,9 @@
     "dateRead": "Dec 31, 2025",
     "year": 2023,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "isbn": "9780615791791",
+    "openLibrary": "OL32730663M"
   },
   {
     "title": "The Last Will & Testament of Senhor da Silva Araújo",
@@ -254,7 +332,13 @@
     "dateRead": "Oct 05, 2025",
     "year": 1989,
     "countryOfOrigin": "Cape Verde",
-    "isoCode": "CV"
+    "isoCode": "CV",
+    "wikidata": "Q3227639",
+    "originalLanguage": "Portuguese",
+    "form": "novel",
+    "isbn": "9780811215657",
+    "openLibrary": "OL3288656M",
+    "translator": "Sheila Faria Glaser"
   },
   {
     "title": "Ignorance",
@@ -264,7 +348,12 @@
     "reviewLink": "https://goodreads.com//review/show/7519067473",
     "year": 2000,
     "countryOfOrigin": "Czech Republic",
-    "isoCode": "CZ"
+    "isoCode": "CZ",
+    "wikidata": "Q3048945",
+    "originalLanguage": "French",
+    "form": "novel",
+    "isbn": "9780060002107",
+    "openLibrary": "OL7274313M"
   },
   {
     "title": "My Brilliant Friend",
@@ -276,16 +365,22 @@
     "countryOfOrigin": "Italy",
     "isoCode": "IT",
     "boty": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q22263533",
+    "originalLanguage": "Italian",
+    "form": "novel",
+    "genres": ["Bildungsroman"]
   },
   {
     "title": "House Under Snow",
     "author": "Bialosky, Jill",
     "rating": 3,
     "dateRead": "Feb 11, 2025",
-    "year": 2024,
+    "year": 2002,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "isbn": "9780156027465",
+    "openLibrary": "OL7365543M"
   },
   {
     "title": "Man in the Dark",
@@ -295,7 +390,13 @@
     "reviewLink": "https://goodreads.com//review/show/7303813285",
     "year": 2008,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q1817920",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["dystopian fiction"],
+    "isbn": "9780571240760",
+    "openLibrary": "OL27280591M"
   },
   {
     "title": "New York State DMV Driver's Manual",
@@ -318,7 +419,13 @@
     "countryOfOrigin": "United States",
     "isoCode": "US",
     "boty": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q6469549",
+    "originalLanguage": "English",
+    "form": "nonfiction",
+    "genres": ["non-fiction"],
+    "isbn": "9780312424305",
+    "openLibrary": "OL33589912M"
   },
   {
     "title": "Held",
@@ -328,7 +435,12 @@
     "reviewLink": "https://goodreads.com//review/show/6841511425",
     "year": 2023,
     "countryOfOrigin": "Canada",
-    "isoCode": "CA"
+    "isoCode": "CA",
+    "wikidata": "Q131727524",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9780771005459",
+    "openLibrary": "OL53226922M"
   },
   {
     "title": "Roman Stories",
@@ -337,8 +449,13 @@
     "dateRead": "Jul 2024",
     "reviewLink": "https://goodreads.com//review/show/6819708115",
     "year": 2023,
-    "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "countryOfOrigin": "Italy",
+    "isoCode": "IT",
+    "wikidata": "Q138544226",
+    "originalLanguage": "Italian",
+    "form": "stories",
+    "isbn": "9780593536322",
+    "openLibrary": "OL46688937M"
   },
   {
     "title": "The Book of Laughter and Forgetting",
@@ -348,7 +465,12 @@
     "reviewLink": "https://goodreads.com//review/show/6436220938",
     "year": 1979,
     "countryOfOrigin": "Czech Republic",
-    "isoCode": "CZ"
+    "isoCode": "CZ",
+    "wikidata": "Q2723517",
+    "originalLanguage": "Czech",
+    "form": "novel",
+    "isbn": "9780060932145",
+    "openLibrary": "OL9239792M"
   },
   {
     "title": "Solaris",
@@ -367,7 +489,13 @@
     "reviewLink": "https://goodreads.com//review/show/6322422150",
     "year": 1986,
     "countryOfOrigin": "France",
-    "isoCode": "FR"
+    "isoCode": "FR",
+    "wikidata": "Q107335486",
+    "originalLanguage": "French",
+    "form": "novel",
+    "isbn": "9780340508022",
+    "openLibrary": "OL21317232M",
+    "translator": "Lanie Goodman"
   },
   {
     "title": "The Unbearable Lightness of Being",
@@ -378,7 +506,13 @@
     "year": 1984,
     "countryOfOrigin": "Czech Republic",
     "isoCode": "CZ",
-    "recList": true
+    "recList": true,
+    "wikidata": "Q917055",
+    "originalLanguage": "Czech",
+    "form": "novel",
+    "genres": ["philosophical fiction"],
+    "isbn": "9780571224388",
+    "openLibrary": "OL30124581M"
   },
   {
     "title": "Bluets",
@@ -388,7 +522,13 @@
     "reviewLink": "https://goodreads.com//review/show/6310781203",
     "year": 2009,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q25205487",
+    "form": "poetry",
+    "genres": ["poetry", "non-fiction", "philosophy", "Lyric essay"],
+    "isbn": "9781933517407",
+    "openLibrary": "OL23081901M",
+    "originalLanguage": "English"
   },
   {
     "title": "Acts of God",
@@ -398,7 +538,8 @@
     "reviewLink": "https://goodreads.com//review/show/6197632989",
     "year": 2022,
     "countryOfOrigin": "India",
-    "isoCode": "IN"
+    "isoCode": "IN",
+    "isbn": "9789356996991"
   },
   {
     "title": "Devil's Advocate",
@@ -408,7 +549,8 @@
     "reviewLink": "https://goodreads.com//review/show/6197591383",
     "year": 2018,
     "countryOfOrigin": "India",
-    "isoCode": "IN"
+    "isoCode": "IN",
+    "isbn": "9789352779857"
   },
   {
     "title": "Ghachar Ghochar",
@@ -419,7 +561,14 @@
     "year": 2013,
     "countryOfOrigin": "India",
     "isoCode": "IN",
-    "botm": true
+    "botm": true,
+    "wikidata": "Q54488367",
+    "originalLanguage": "Kannada",
+    "genres": ["psychological fiction"],
+    "isbn": "9780143111689",
+    "openLibrary": "OL27227359M",
+    "form": "novel",
+    "translator": "Srinath Perur"
   },
   {
     "title": "Nine Stories",
@@ -429,7 +578,12 @@
     "reviewLink": "https://goodreads.com//review/show/5671594486",
     "year": 1953,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q795062",
+    "originalLanguage": "English",
+    "form": "stories",
+    "isbn": "9780316767729",
+    "openLibrary": "OL9539890M"
   },
   {
     "title": "If on a Winter's Night a Traveler",
@@ -439,7 +593,11 @@
     "year": 1979,
     "countryOfOrigin": "Italy",
     "isoCode": "IT",
-    "recList": true
+    "recList": true,
+    "wikidata": "Q1032190",
+    "originalLanguage": "Italian",
+    "form": "novel",
+    "genres": ["hypertext fiction"]
   },
   {
     "title": "Airframe",
@@ -449,7 +607,13 @@
     "reviewLink": "https://goodreads.com//review/show/5096549063",
     "year": 1996,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q249407",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["techno-thriller", "science fiction", "thriller"],
+    "isbn": "9780099556312",
+    "openLibrary": "OL9274082M"
   },
   {
     "title": "Twenty Love Poems and a Song of Despair",
@@ -460,7 +624,13 @@
     "year": 1924,
     "countryOfOrigin": "Chile",
     "isoCode": "CL",
-    "botm": true
+    "botm": true,
+    "wikidata": "Q5219975",
+    "originalLanguage": "Spanish",
+    "form": "poetry",
+    "genres": ["love"],
+    "isbn": "9780143039969",
+    "openLibrary": "OL7361808M"
   },
   {
     "title": "Tomorrow, and Tomorrow, and Tomorrow",
@@ -470,7 +640,12 @@
     "reviewLink": "https://goodreads.com//review/show/5055264509",
     "year": 2022,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q115818209",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9780735243347",
+    "openLibrary": "OL47709411M"
   },
   {
     "title": "Who's Afraid of Virginia Woolf?",
@@ -480,7 +655,11 @@
     "reviewLink": "https://goodreads.com//review/show/5047425848",
     "year": 1962,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q856274",
+    "originalLanguage": "English",
+    "form": "play",
+    "genres": ["drama fiction"]
   },
   {
     "title": "Whereabouts",
@@ -490,7 +669,13 @@
     "reviewLink": "https://goodreads.com//review/show/5043761078",
     "year": 2018,
     "countryOfOrigin": "Italy",
-    "isoCode": "IT"
+    "isoCode": "IT",
+    "wikidata": "Q105413180",
+    "originalLanguage": "Italian",
+    "form": "novel",
+    "isbn": "9780593318317",
+    "openLibrary": "OL30088839M",
+    "translator": "Jhumpa Lahiri"
   },
   {
     "title": "A Streetcar Named Desire",
@@ -500,7 +685,13 @@
     "reviewLink": "https://goodreads.com//review/show/5010234845",
     "year": 1947,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q842106",
+    "originalLanguage": "English",
+    "form": "play",
+    "genres": ["Southern Gothic"],
+    "isbn": "9780822210894",
+    "openLibrary": "OL21556175M"
   },
   {
     "title": "Either/Or",
@@ -512,7 +703,11 @@
     "countryOfOrigin": "United States",
     "isoCode": "US",
     "boty": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q112609827",
+    "originalLanguage": "English",
+    "isbn": "9780525557593",
+    "openLibrary": "OL35162615M"
   },
   {
     "title": "Important Artifacts and Personal Property from the Collection of Lenore Doolan and Harold Morris, Including Books, Street Fashion, and Jewelry",
@@ -522,7 +717,10 @@
     "year": 2009,
     "countryOfOrigin": "Canada",
     "isoCode": "CA",
-    "recList": true
+    "recList": true,
+    "isbn": "9780374175306",
+    "openLibrary": "OL22658008M",
+    "form": "nonfiction"
   },
   {
     "title": "Exercises in Style",
@@ -533,7 +731,14 @@
     "countryOfOrigin": "France",
     "isoCode": "FR",
     "botm": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q2712266",
+    "originalLanguage": "French",
+    "form": "novel",
+    "genres": ["constrained writing"],
+    "isbn": "9780811207898",
+    "openLibrary": "OL4111126M",
+    "translator": "Barbara Wright"
   },
   {
     "title": "Time's Arrow",
@@ -542,7 +747,12 @@
     "dateRead": "Feb 2022",
     "year": 1991,
     "countryOfOrigin": "United Kingdom",
-    "isoCode": "GB"
+    "isoCode": "GB",
+    "wikidata": "Q7804773",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9780679735724",
+    "openLibrary": "OL7700018M"
   },
   {
     "title": "The Test of My Life",
@@ -551,7 +761,9 @@
     "dateRead": "Feb 2022",
     "year": 2013,
     "countryOfOrigin": "India",
-    "isoCode": "IN"
+    "isoCode": "IN",
+    "isbn": "9788184002980",
+    "openLibrary": "OL31218932M"
   },
   {
     "title": "The Sense of an Ending",
@@ -560,7 +772,13 @@
     "dateRead": "Jan 16, 2022",
     "year": 2011,
     "countryOfOrigin": "United Kingdom",
-    "isoCode": "GB"
+    "isoCode": "GB",
+    "wikidata": "Q1331310",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["postmodern fiction"],
+    "isbn": "9780224094153",
+    "openLibrary": "OL25123891M"
   },
   {
     "title": "Eileen",
@@ -569,7 +787,12 @@
     "dateRead": "Jan 2022",
     "year": 2015,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q20899436",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9781594206627",
+    "openLibrary": "OL26888518M"
   },
   {
     "title": "The Complete Maus",
@@ -578,7 +801,13 @@
     "dateRead": "Sep 26, 2021",
     "year": 1991,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q59696",
+    "originalLanguage": "English",
+    "form": "graphic",
+    "genres": ["biography", "memoir", "anthropomorphic comic", "graphic novel"],
+    "isbn": "9780141014081",
+    "openLibrary": "OL7358382M"
   },
   {
     "title": "Kari",
@@ -588,7 +817,10 @@
     "year": 2008,
     "countryOfOrigin": "India",
     "isoCode": "IN",
-    "botm": true
+    "botm": true,
+    "isbn": "9788172237103",
+    "openLibrary": "OL16779382M",
+    "form": "graphic"
   },
   {
     "title": "Persepolis: The Story of a Childhood",
@@ -597,7 +829,13 @@
     "dateRead": "Sep 26, 2021",
     "year": 2000,
     "countryOfOrigin": "Iran",
-    "isoCode": "IR"
+    "isoCode": "IR",
+    "wikidata": "Q756604",
+    "originalLanguage": "French",
+    "form": "graphic",
+    "genres": ["graphic novel", "graphic memoir", "Bildungsroman"],
+    "isbn": "9780375714573",
+    "openLibrary": "OL7426692M"
   },
   {
     "title": "Persepolis 2: The Story of a Return",
@@ -606,7 +844,12 @@
     "dateRead": "Sep 26, 2021",
     "year": 2004,
     "countryOfOrigin": "Iran",
-    "isoCode": "IR"
+    "isoCode": "IR",
+    "wikidata": "Q138559006",
+    "originalLanguage": "English",
+    "form": "graphic",
+    "isbn": "9780375714665",
+    "openLibrary": "OL7426699M"
   },
   {
     "title": "Animal Farm",
@@ -618,7 +861,18 @@
     "isoCode": "GB",
     "botm": true,
     "boty": true,
-    "recList": true
+    "recList": true,
+    "wikidata": "Q1396889",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": [
+      "roman à clef",
+      "satirical fiction",
+      "fable",
+      "dystopian fiction"
+    ],
+    "isbn": "9780451526342",
+    "openLibrary": "OL31677688M"
   },
   {
     "title": "Eleven",
@@ -627,7 +881,11 @@
     "dateRead": "Jan 2021",
     "year": 2010,
     "countryOfOrigin": "United Kingdom",
-    "isoCode": "GB"
+    "isoCode": "GB",
+    "isbn": "9781847379689",
+    "openLibrary": "OL31318695M",
+    "originalLanguage": "English",
+    "form": "novel"
   },
   {
     "title": "The Idiot",
@@ -636,7 +894,12 @@
     "dateRead": "Jan 2021",
     "year": 2017,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q34633154",
+    "originalLanguage": "English",
+    "isbn": "9781594205613",
+    "openLibrary": "OL26367861M",
+    "form": "novel"
   },
   {
     "title": "Normal People",
@@ -646,7 +909,12 @@
     "year": 2018,
     "countryOfOrigin": "Ireland",
     "isoCode": "IE",
-    "recList": true
+    "recList": true,
+    "wikidata": "Q55360383",
+    "originalLanguage": "English",
+    "form": "novel",
+    "isbn": "9781984822178",
+    "openLibrary": "OL27330017M"
   },
   {
     "title": "Let It Snow",
@@ -655,7 +923,11 @@
     "dateRead": "Jan 2019",
     "year": 2008,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q6532814",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["romantic fiction"]
   },
   {
     "title": "We Are Okay",
@@ -664,7 +936,11 @@
     "dateRead": "Jan 2019",
     "year": 2017,
     "countryOfOrigin": "United States",
-    "isoCode": "US"
+    "isoCode": "US",
+    "wikidata": "Q110413390",
+    "originalLanguage": "English",
+    "isbn": "9780525425892",
+    "openLibrary": "OL26886929M"
   },
   {
     "title": "An Absolutely Remarkable Thing",
@@ -674,6 +950,12 @@
     "year": 2018,
     "countryOfOrigin": "United States",
     "isoCode": "US",
-    "recList": true
+    "recList": true,
+    "wikidata": "Q41663453",
+    "originalLanguage": "English",
+    "form": "novel",
+    "genres": ["science fiction"],
+    "isbn": "9781524743451",
+    "openLibrary": "OL26869165M"
   }
 ]
